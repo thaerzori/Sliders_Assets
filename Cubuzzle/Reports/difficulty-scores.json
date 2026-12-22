@@ -1,0 +1,808 @@
+{
+  "3dobjects": {
+    "4": {
+      "tileSimilarity": 16.3,
+      "rotationAmbiguity": 11.97,
+      "colorSimilarity": 36.19,
+      "uniformRegions": 5.99,
+      "edgeAmbiguity": 10.37,
+      "repeatingPatterns": 45.49
+    },
+    "5": {
+      "tileSimilarity": 18.72,
+      "rotationAmbiguity": 15.23,
+      "colorSimilarity": 33.67,
+      "uniformRegions": 7.75,
+      "edgeAmbiguity": 14.6,
+      "repeatingPatterns": 48.57
+    },
+    "6": {
+      "tileSimilarity": 22.49,
+      "rotationAmbiguity": 16.08,
+      "colorSimilarity": 37.82,
+      "uniformRegions": 9.09,
+      "edgeAmbiguity": 17.56,
+      "repeatingPatterns": 58.27
+    }
+  },
+  "4thofjuly": {
+    "4": {
+      "tileSimilarity": 42.34,
+      "rotationAmbiguity": 36.48,
+      "colorSimilarity": 63.39,
+      "uniformRegions": 21.47,
+      "edgeAmbiguity": 49.12,
+      "repeatingPatterns": 63.98
+    },
+    "5": {
+      "tileSimilarity": 44.27,
+      "rotationAmbiguity": 37.57,
+      "colorSimilarity": 63.33,
+      "uniformRegions": 22.33,
+      "edgeAmbiguity": 50.96,
+      "repeatingPatterns": 66.21
+    },
+    "6": {
+      "tileSimilarity": 45.4,
+      "rotationAmbiguity": 39.59,
+      "colorSimilarity": 62.68,
+      "uniformRegions": 23.21,
+      "edgeAmbiguity": 54.22,
+      "repeatingPatterns": 70.17
+    }
+  },
+  "apples": {
+    "4": {
+      "tileSimilarity": 24.41,
+      "rotationAmbiguity": 14.56,
+      "colorSimilarity": 56.27,
+      "uniformRegions": 7.48,
+      "edgeAmbiguity": 36.98,
+      "repeatingPatterns": 52.75
+    },
+    "5": {
+      "tileSimilarity": 26.9,
+      "rotationAmbiguity": 16.42,
+      "colorSimilarity": 58.29,
+      "uniformRegions": 9.31,
+      "edgeAmbiguity": 36.54,
+      "repeatingPatterns": 57.1
+    },
+    "6": {
+      "tileSimilarity": 31.14,
+      "rotationAmbiguity": 17.09,
+      "colorSimilarity": 60.46,
+      "uniformRegions": 9.92,
+      "edgeAmbiguity": 45.59,
+      "repeatingPatterns": 57.35
+    }
+  },
+  "beach-day": {
+    "4": {
+      "tileSimilarity": 24.85,
+      "rotationAmbiguity": 19.86,
+      "colorSimilarity": 47.41,
+      "uniformRegions": 9.35,
+      "edgeAmbiguity": 25.46,
+      "repeatingPatterns": 36.12
+    },
+    "5": {
+      "tileSimilarity": 25.7,
+      "rotationAmbiguity": 21.41,
+      "colorSimilarity": 44.96,
+      "uniformRegions": 10.57,
+      "edgeAmbiguity": 32.45,
+      "repeatingPatterns": 44.09
+    },
+    "6": {
+      "tileSimilarity": 30.64,
+      "rotationAmbiguity": 21.9,
+      "colorSimilarity": 51.04,
+      "uniformRegions": 11.51,
+      "edgeAmbiguity": 32.4,
+      "repeatingPatterns": 48.93
+    }
+  },
+  "bird1": {
+    "4": {
+      "tileSimilarity": 27.78,
+      "rotationAmbiguity": 22.33,
+      "colorSimilarity": 42.97,
+      "uniformRegions": 10.71,
+      "edgeAmbiguity": 35.71,
+      "repeatingPatterns": 32.26
+    },
+    "5": {
+      "tileSimilarity": 32.45,
+      "rotationAmbiguity": 24.9,
+      "colorSimilarity": 51.29,
+      "uniformRegions": 12.09,
+      "edgeAmbiguity": 35.31,
+      "repeatingPatterns": 35.13
+    },
+    "6": {
+      "tileSimilarity": 34.07,
+      "rotationAmbiguity": 27.88,
+      "colorSimilarity": 49.99,
+      "uniformRegions": 15.69,
+      "edgeAmbiguity": 37.27,
+      "repeatingPatterns": 44.43
+    }
+  },
+  "calf": {
+    "4": {
+      "tileSimilarity": 43.24,
+      "rotationAmbiguity": 36.91,
+      "colorSimilarity": 63.83,
+      "uniformRegions": 23.81,
+      "edgeAmbiguity": 43.72,
+      "repeatingPatterns": 58.12
+    },
+    "5": {
+      "tileSimilarity": 43.95,
+      "rotationAmbiguity": 32.66,
+      "colorSimilarity": 63.03,
+      "uniformRegions": 23.14,
+      "edgeAmbiguity": 46.23,
+      "repeatingPatterns": 59.74
+    },
+    "6": {
+      "tileSimilarity": 47.14,
+      "rotationAmbiguity": 36.6,
+      "colorSimilarity": 63.91,
+      "uniformRegions": 25.23,
+      "edgeAmbiguity": 48.61,
+      "repeatingPatterns": 65.56
+    }
+  },
+  "car": {
+    "4": {
+      "tileSimilarity": 38.45,
+      "rotationAmbiguity": 29.37,
+      "colorSimilarity": 63.47,
+      "uniformRegions": 15.14,
+      "edgeAmbiguity": 43.18,
+      "repeatingPatterns": 59.02
+    },
+    "5": {
+      "tileSimilarity": 38.3,
+      "rotationAmbiguity": 32.1,
+      "colorSimilarity": 64.2,
+      "uniformRegions": 16.09,
+      "edgeAmbiguity": 49.84,
+      "repeatingPatterns": 55.63
+    },
+    "6": {
+      "tileSimilarity": 40.54,
+      "rotationAmbiguity": 30.83,
+      "colorSimilarity": 66.71,
+      "uniformRegions": 15.97,
+      "edgeAmbiguity": 48.68,
+      "repeatingPatterns": 65.23
+    }
+  },
+  "cards": {
+    "4": {
+      "tileSimilarity": 36.6,
+      "rotationAmbiguity": 28.06,
+      "colorSimilarity": 74.79,
+      "uniformRegions": 5.96,
+      "edgeAmbiguity": 66.36,
+      "repeatingPatterns": 61.65
+    },
+    "5": {
+      "tileSimilarity": 32.29,
+      "rotationAmbiguity": 23.46,
+      "colorSimilarity": 76.51,
+      "uniformRegions": 5.44,
+      "edgeAmbiguity": 70.01,
+      "repeatingPatterns": 58.99
+    },
+    "6": {
+      "tileSimilarity": 29.86,
+      "rotationAmbiguity": 21.04,
+      "colorSimilarity": 75.89,
+      "uniformRegions": 5.21,
+      "edgeAmbiguity": 70.15,
+      "repeatingPatterns": 55.83
+    }
+  },
+  "countryside": {
+    "4": {
+      "tileSimilarity": 42.3,
+      "rotationAmbiguity": 34.67,
+      "colorSimilarity": 59.7,
+      "uniformRegions": 22.5,
+      "edgeAmbiguity": 47.21,
+      "repeatingPatterns": 65.77
+    },
+    "5": {
+      "tileSimilarity": 46.88,
+      "rotationAmbiguity": 37.77,
+      "colorSimilarity": 63.84,
+      "uniformRegions": 25.37,
+      "edgeAmbiguity": 48.52,
+      "repeatingPatterns": 63.99
+    },
+    "6": {
+      "tileSimilarity": 49.0,
+      "rotationAmbiguity": 39.05,
+      "colorSimilarity": 68.59,
+      "uniformRegions": 25.91,
+      "edgeAmbiguity": 52.4,
+      "repeatingPatterns": 66.73
+    }
+  },
+  "darksideofthemoon": {
+    "4": {
+      "tileSimilarity": 60.75,
+      "rotationAmbiguity": 46.81,
+      "colorSimilarity": 81.96,
+      "uniformRegions": 29.82,
+      "edgeAmbiguity": 55.38,
+      "repeatingPatterns": 63.18
+    },
+    "5": {
+      "tileSimilarity": 62.72,
+      "rotationAmbiguity": 46.92,
+      "colorSimilarity": 76.71,
+      "uniformRegions": 35.01,
+      "edgeAmbiguity": 54.84,
+      "repeatingPatterns": 64.69
+    },
+    "6": {
+      "tileSimilarity": 67.8,
+      "rotationAmbiguity": 56.4,
+      "colorSimilarity": 83.81,
+      "uniformRegions": 41.23,
+      "edgeAmbiguity": 60.63,
+      "repeatingPatterns": 72.89
+    }
+  },
+  "easter-eggs": {
+    "4": {
+      "tileSimilarity": 30.01,
+      "rotationAmbiguity": 22.15,
+      "colorSimilarity": 55.34,
+      "uniformRegions": 12.28,
+      "edgeAmbiguity": 24.66,
+      "repeatingPatterns": 58.72
+    },
+    "5": {
+      "tileSimilarity": 32.9,
+      "rotationAmbiguity": 26.22,
+      "colorSimilarity": 56.15,
+      "uniformRegions": 14.58,
+      "edgeAmbiguity": 35.92,
+      "repeatingPatterns": 54.53
+    },
+    "6": {
+      "tileSimilarity": 34.01,
+      "rotationAmbiguity": 25.26,
+      "colorSimilarity": 57.32,
+      "uniformRegions": 15.24,
+      "edgeAmbiguity": 37.17,
+      "repeatingPatterns": 59.92
+    }
+  },
+  "easter": {
+    "4": {
+      "tileSimilarity": 30.87,
+      "rotationAmbiguity": 24.39,
+      "colorSimilarity": 54.89,
+      "uniformRegions": 14.13,
+      "edgeAmbiguity": 32.08,
+      "repeatingPatterns": 54.19
+    },
+    "5": {
+      "tileSimilarity": 33.09,
+      "rotationAmbiguity": 26.53,
+      "colorSimilarity": 52.61,
+      "uniformRegions": 16.26,
+      "edgeAmbiguity": 36.61,
+      "repeatingPatterns": 59.46
+    },
+    "6": {
+      "tileSimilarity": 34.94,
+      "rotationAmbiguity": 28.1,
+      "colorSimilarity": 53.63,
+      "uniformRegions": 17.85,
+      "edgeAmbiguity": 37.12,
+      "repeatingPatterns": 59.96
+    }
+  },
+  "fireworks": {
+    "4": {
+      "tileSimilarity": 52.29,
+      "rotationAmbiguity": 43.48,
+      "colorSimilarity": 60.19,
+      "uniformRegions": 28.14,
+      "edgeAmbiguity": 49.44,
+      "repeatingPatterns": 48.88
+    },
+    "5": {
+      "tileSimilarity": 56.82,
+      "rotationAmbiguity": 48.76,
+      "colorSimilarity": 69.51,
+      "uniformRegions": 31.43,
+      "edgeAmbiguity": 53.97,
+      "repeatingPatterns": 60.42
+    },
+    "6": {
+      "tileSimilarity": 59.67,
+      "rotationAmbiguity": 50.53,
+      "colorSimilarity": 74.74,
+      "uniformRegions": 33.77,
+      "edgeAmbiguity": 56.53,
+      "repeatingPatterns": 62.06
+    }
+  },
+  "flowers": {
+    "4": {
+      "tileSimilarity": 40.59,
+      "rotationAmbiguity": 32.71,
+      "colorSimilarity": 60.57,
+      "uniformRegions": 18.84,
+      "edgeAmbiguity": 43.92,
+      "repeatingPatterns": 50.96
+    },
+    "5": {
+      "tileSimilarity": 42.95,
+      "rotationAmbiguity": 34.1,
+      "colorSimilarity": 64.43,
+      "uniformRegions": 19.66,
+      "edgeAmbiguity": 54.29,
+      "repeatingPatterns": 58.45
+    },
+    "6": {
+      "tileSimilarity": 46.34,
+      "rotationAmbiguity": 36.81,
+      "colorSimilarity": 64.58,
+      "uniformRegions": 21.71,
+      "edgeAmbiguity": 50.59,
+      "repeatingPatterns": 60.71
+    }
+  },
+  "goldengate": {
+    "4": {
+      "tileSimilarity": 63.64,
+      "rotationAmbiguity": 39.59,
+      "colorSimilarity": 69.21,
+      "uniformRegions": 29.51,
+      "edgeAmbiguity": 49.29,
+      "repeatingPatterns": 60.84
+    },
+    "5": {
+      "tileSimilarity": 66.84,
+      "rotationAmbiguity": 41.39,
+      "colorSimilarity": 68.98,
+      "uniformRegions": 35.5,
+      "edgeAmbiguity": 50.55,
+      "repeatingPatterns": 71.74
+    },
+    "6": {
+      "tileSimilarity": 70.31,
+      "rotationAmbiguity": 45.35,
+      "colorSimilarity": 75.09,
+      "uniformRegions": 38.36,
+      "edgeAmbiguity": 53.27,
+      "repeatingPatterns": 72.44
+    }
+  },
+  "hummingbird": {
+    "4": {
+      "tileSimilarity": 42.09,
+      "rotationAmbiguity": 42.36,
+      "colorSimilarity": 50.16,
+      "uniformRegions": 32.16,
+      "edgeAmbiguity": 31.68,
+      "repeatingPatterns": 59.54
+    },
+    "5": {
+      "tileSimilarity": 52.41,
+      "rotationAmbiguity": 45.82,
+      "colorSimilarity": 56.22,
+      "uniformRegions": 38.31,
+      "edgeAmbiguity": 37.7,
+      "repeatingPatterns": 64.73
+    },
+    "6": {
+      "tileSimilarity": 54.86,
+      "rotationAmbiguity": 49.98,
+      "colorSimilarity": 57.52,
+      "uniformRegions": 41.17,
+      "edgeAmbiguity": 43.92,
+      "repeatingPatterns": 71.22
+    }
+  },
+  "jellyfish": {
+    "4": {
+      "tileSimilarity": 52.69,
+      "rotationAmbiguity": 45.37,
+      "colorSimilarity": 66.59,
+      "uniformRegions": 33.79,
+      "edgeAmbiguity": 39.4,
+      "repeatingPatterns": 56.78
+    },
+    "5": {
+      "tileSimilarity": 58.58,
+      "rotationAmbiguity": 47.55,
+      "colorSimilarity": 66.37,
+      "uniformRegions": 38.02,
+      "edgeAmbiguity": 43.55,
+      "repeatingPatterns": 64.02
+    },
+    "6": {
+      "tileSimilarity": 63.49,
+      "rotationAmbiguity": 54.9,
+      "colorSimilarity": 71.77,
+      "uniformRegions": 44.58,
+      "edgeAmbiguity": 49.88,
+      "repeatingPatterns": 70.43
+    }
+  },
+  "kittens": {
+    "4": {
+      "tileSimilarity": 36.08,
+      "rotationAmbiguity": 27.9,
+      "colorSimilarity": 57.54,
+      "uniformRegions": 16.49,
+      "edgeAmbiguity": 39.34,
+      "repeatingPatterns": 49.11
+    },
+    "5": {
+      "tileSimilarity": 39.91,
+      "rotationAmbiguity": 31.23,
+      "colorSimilarity": 63.02,
+      "uniformRegions": 19.06,
+      "edgeAmbiguity": 44.7,
+      "repeatingPatterns": 55.3
+    },
+    "6": {
+      "tileSimilarity": 42.72,
+      "rotationAmbiguity": 30.1,
+      "colorSimilarity": 63.27,
+      "uniformRegions": 19.37,
+      "edgeAmbiguity": 50.71,
+      "repeatingPatterns": 60.11
+    }
+  },
+  "leafs": {
+    "4": {
+      "tileSimilarity": 45.78,
+      "rotationAmbiguity": 35.14,
+      "colorSimilarity": 70.75,
+      "uniformRegions": 21.9,
+      "edgeAmbiguity": 55.55,
+      "repeatingPatterns": 51.58
+    },
+    "5": {
+      "tileSimilarity": 46.75,
+      "rotationAmbiguity": 35.91,
+      "colorSimilarity": 68.33,
+      "uniformRegions": 24.52,
+      "edgeAmbiguity": 48.59,
+      "repeatingPatterns": 60.7
+    },
+    "6": {
+      "tileSimilarity": 50.37,
+      "rotationAmbiguity": 38.31,
+      "colorSimilarity": 72.39,
+      "uniformRegions": 27.65,
+      "edgeAmbiguity": 53.12,
+      "repeatingPatterns": 59.38
+    }
+  },
+  "lion": {
+    "4": {
+      "tileSimilarity": 41.88,
+      "rotationAmbiguity": 34.78,
+      "colorSimilarity": 57.16,
+      "uniformRegions": 23.12,
+      "edgeAmbiguity": 48.28,
+      "repeatingPatterns": 57.28
+    },
+    "5": {
+      "tileSimilarity": 44.74,
+      "rotationAmbiguity": 36.89,
+      "colorSimilarity": 57.63,
+      "uniformRegions": 26.03,
+      "edgeAmbiguity": 44.14,
+      "repeatingPatterns": 58.04
+    },
+    "6": {
+      "tileSimilarity": 47.55,
+      "rotationAmbiguity": 38.82,
+      "colorSimilarity": 62.19,
+      "uniformRegions": 28.47,
+      "edgeAmbiguity": 47.39,
+      "repeatingPatterns": 63.08
+    }
+  },
+  "lonepine": {
+    "4": {
+      "tileSimilarity": 48.15,
+      "rotationAmbiguity": 40.58,
+      "colorSimilarity": 64.08,
+      "uniformRegions": 26.69,
+      "edgeAmbiguity": 46.07,
+      "repeatingPatterns": 57.33
+    },
+    "5": {
+      "tileSimilarity": 50.48,
+      "rotationAmbiguity": 39.71,
+      "colorSimilarity": 68.82,
+      "uniformRegions": 27.64,
+      "edgeAmbiguity": 49.16,
+      "repeatingPatterns": 65.36
+    },
+    "6": {
+      "tileSimilarity": 55.01,
+      "rotationAmbiguity": 46.66,
+      "colorSimilarity": 70.44,
+      "uniformRegions": 31.44,
+      "edgeAmbiguity": 53.32,
+      "repeatingPatterns": 72.48
+    }
+  },
+  "morrobay": {
+    "4": {
+      "tileSimilarity": 44.65,
+      "rotationAmbiguity": 37.87,
+      "colorSimilarity": 62.64,
+      "uniformRegions": 23.53,
+      "edgeAmbiguity": 40.22,
+      "repeatingPatterns": 53.34
+    },
+    "5": {
+      "tileSimilarity": 46.26,
+      "rotationAmbiguity": 35.67,
+      "colorSimilarity": 65.72,
+      "uniformRegions": 22.94,
+      "edgeAmbiguity": 43.53,
+      "repeatingPatterns": 52.82
+    },
+    "6": {
+      "tileSimilarity": 49.26,
+      "rotationAmbiguity": 42.58,
+      "colorSimilarity": 67.27,
+      "uniformRegions": 27.17,
+      "edgeAmbiguity": 52.95,
+      "repeatingPatterns": 63.83
+    }
+  },
+  "orca": {
+    "4": {
+      "tileSimilarity": 33.93,
+      "rotationAmbiguity": 22.65,
+      "colorSimilarity": 52.46,
+      "uniformRegions": 11.08,
+      "edgeAmbiguity": 43.18,
+      "repeatingPatterns": 52.45
+    },
+    "5": {
+      "tileSimilarity": 38.36,
+      "rotationAmbiguity": 27.83,
+      "colorSimilarity": 56.07,
+      "uniformRegions": 15.27,
+      "edgeAmbiguity": 43.49,
+      "repeatingPatterns": 42.96
+    },
+    "6": {
+      "tileSimilarity": 41.9,
+      "rotationAmbiguity": 28.37,
+      "colorSimilarity": 57.56,
+      "uniformRegions": 16.93,
+      "edgeAmbiguity": 45.99,
+      "repeatingPatterns": 48.29
+    }
+  },
+  "pelican": {
+    "4": {
+      "tileSimilarity": 70.41,
+      "rotationAmbiguity": 59.76,
+      "colorSimilarity": 83.25,
+      "uniformRegions": 52.03,
+      "edgeAmbiguity": 51.81,
+      "repeatingPatterns": 68.41
+    },
+    "5": {
+      "tileSimilarity": 73.69,
+      "rotationAmbiguity": 60.62,
+      "colorSimilarity": 84.94,
+      "uniformRegions": 51.71,
+      "edgeAmbiguity": 58.73,
+      "repeatingPatterns": 71.47
+    },
+    "6": {
+      "tileSimilarity": 78.13,
+      "rotationAmbiguity": 67.73,
+      "colorSimilarity": 86.25,
+      "uniformRegions": 59.39,
+      "edgeAmbiguity": 58.06,
+      "repeatingPatterns": 78.17
+    }
+  },
+  "pizza": {
+    "4": {
+      "tileSimilarity": 33.59,
+      "rotationAmbiguity": 26.59,
+      "colorSimilarity": 46.88,
+      "uniformRegions": 15.9,
+      "edgeAmbiguity": 35.28,
+      "repeatingPatterns": 44.48
+    },
+    "5": {
+      "tileSimilarity": 38.43,
+      "rotationAmbiguity": 28.54,
+      "colorSimilarity": 57.9,
+      "uniformRegions": 18.6,
+      "edgeAmbiguity": 45.77,
+      "repeatingPatterns": 43.59
+    },
+    "6": {
+      "tileSimilarity": 42.06,
+      "rotationAmbiguity": 33.85,
+      "colorSimilarity": 59.18,
+      "uniformRegions": 23.43,
+      "edgeAmbiguity": 48.12,
+      "repeatingPatterns": 63.1
+    }
+  },
+  "plates": {
+    "4": {
+      "tileSimilarity": 28.01,
+      "rotationAmbiguity": 22.89,
+      "colorSimilarity": 51.67,
+      "uniformRegions": 12.01,
+      "edgeAmbiguity": 37.31,
+      "repeatingPatterns": 48.56
+    },
+    "5": {
+      "tileSimilarity": 32.29,
+      "rotationAmbiguity": 23.65,
+      "colorSimilarity": 53.62,
+      "uniformRegions": 13.0,
+      "edgeAmbiguity": 39.43,
+      "repeatingPatterns": 52.79
+    },
+    "6": {
+      "tileSimilarity": 35.36,
+      "rotationAmbiguity": 26.52,
+      "colorSimilarity": 54.28,
+      "uniformRegions": 14.94,
+      "edgeAmbiguity": 40.12,
+      "repeatingPatterns": 57.65
+    }
+  },
+  "puppies": {
+    "4": {
+      "tileSimilarity": 34.78,
+      "rotationAmbiguity": 25.31,
+      "colorSimilarity": 57.05,
+      "uniformRegions": 14.24,
+      "edgeAmbiguity": 48.28,
+      "repeatingPatterns": 46.43
+    },
+    "5": {
+      "tileSimilarity": 38.78,
+      "rotationAmbiguity": 31.39,
+      "colorSimilarity": 60.0,
+      "uniformRegions": 18.17,
+      "edgeAmbiguity": 45.61,
+      "repeatingPatterns": 53.72
+    },
+    "6": {
+      "tileSimilarity": 38.55,
+      "rotationAmbiguity": 30.08,
+      "colorSimilarity": 62.58,
+      "uniformRegions": 18.69,
+      "edgeAmbiguity": 49.09,
+      "repeatingPatterns": 57.01
+    }
+  },
+  "scenic": {
+    "4": {
+      "tileSimilarity": 24.6,
+      "rotationAmbiguity": 19.22,
+      "colorSimilarity": 51.32,
+      "uniformRegions": 8.21,
+      "edgeAmbiguity": 35.46,
+      "repeatingPatterns": 53.18
+    },
+    "5": {
+      "tileSimilarity": 25.78,
+      "rotationAmbiguity": 20.11,
+      "colorSimilarity": 49.33,
+      "uniformRegions": 8.56,
+      "edgeAmbiguity": 30.83,
+      "repeatingPatterns": 52.79
+    },
+    "6": {
+      "tileSimilarity": 25.91,
+      "rotationAmbiguity": 21.05,
+      "colorSimilarity": 50.56,
+      "uniformRegions": 9.01,
+      "edgeAmbiguity": 36.14,
+      "repeatingPatterns": 52.49
+    }
+  },
+  "spacewalk": {
+    "4": {
+      "tileSimilarity": 33.73,
+      "rotationAmbiguity": 26.85,
+      "colorSimilarity": 57.52,
+      "uniformRegions": 13.92,
+      "edgeAmbiguity": 40.05,
+      "repeatingPatterns": 49.74
+    },
+    "5": {
+      "tileSimilarity": 38.92,
+      "rotationAmbiguity": 26.93,
+      "colorSimilarity": 56.14,
+      "uniformRegions": 16.71,
+      "edgeAmbiguity": 41.8,
+      "repeatingPatterns": 52.99
+    },
+    "6": {
+      "tileSimilarity": 41.41,
+      "rotationAmbiguity": 32.47,
+      "colorSimilarity": 59.48,
+      "uniformRegions": 19.03,
+      "edgeAmbiguity": 46.97,
+      "repeatingPatterns": 59.92
+    }
+  },
+  "tropicalfish": {
+    "4": {
+      "tileSimilarity": 44.74,
+      "rotationAmbiguity": 31.12,
+      "colorSimilarity": 68.21,
+      "uniformRegions": 18.9,
+      "edgeAmbiguity": 48.39,
+      "repeatingPatterns": 58.34
+    },
+    "5": {
+      "tileSimilarity": 48.61,
+      "rotationAmbiguity": 34.81,
+      "colorSimilarity": 65.72,
+      "uniformRegions": 21.07,
+      "edgeAmbiguity": 48.73,
+      "repeatingPatterns": 64.78
+    },
+    "6": {
+      "tileSimilarity": 48.13,
+      "rotationAmbiguity": 36.91,
+      "colorSimilarity": 69.02,
+      "uniformRegions": 23.03,
+      "edgeAmbiguity": 53.15,
+      "repeatingPatterns": 63.7
+    }
+  },
+  "zebras": {
+    "4": {
+      "tileSimilarity": 39.0,
+      "rotationAmbiguity": 28.92,
+      "colorSimilarity": 72.39,
+      "uniformRegions": 7.3,
+      "edgeAmbiguity": 57.09,
+      "repeatingPatterns": 26.07
+    },
+    "5": {
+      "tileSimilarity": 33.2,
+      "rotationAmbiguity": 25.72,
+      "colorSimilarity": 74.33,
+      "uniformRegions": 7.42,
+      "edgeAmbiguity": 56.61,
+      "repeatingPatterns": 34.63
+    },
+    "6": {
+      "tileSimilarity": 31.85,
+      "rotationAmbiguity": 22.32,
+      "colorSimilarity": 79.23,
+      "uniformRegions": 7.19,
+      "edgeAmbiguity": 62.26,
+      "repeatingPatterns": 35.85
+    }
+  }
+}

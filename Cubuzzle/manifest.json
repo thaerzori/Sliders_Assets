@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "analyzerVersion": "1.0",
+  "images": [
+    {
+      "id": "3dobjects",
+      "file": "Levels/01-Easy/3DObjects.png",
+      "difficulty": 1,
+      "complexity": 4,
+      "estimatedComplexity": 4,
+      "boardComplexity": {
+        "4": 1,
+        "5": 3,
+        "6": 8
+      },
+      "sha256": "921b890676033863f3856d405628d5c5c93721b1496450723e24eac9af3b2b50",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "beach-day",
+      "file": "Levels/01-Easy/Beach day.PNG",
+      "difficulty": 1,
+      "complexity": 14,
+      "estimatedComplexity": 14,
+      "boardComplexity": {
+        "4": 11,
+        "5": 14,
+        "6": 19
+      },
+      "sha256": "d6471cfbe1321779ca71c04b3dc386a73c0f8ba687761557f0e37a7fffa1a976",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "scenic",
+      "file": "Levels/01-Easy/Scenic.PNG",
+      "difficulty": 1,
+      "complexity": 16,
+      "estimatedComplexity": 16,
+      "boardComplexity": {
+        "4": 15,
+        "5": 15,
+        "6": 17
+      },
+      "sha256": "14b978705a966c8edceb25e4d67a5279d6589a31aad58460234778853ff3d4a9",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "bird1",
+      "file": "Levels/01-Easy/Bird1.jpeg",
+      "difficulty": 1,
+      "complexity": 18,
+      "estimatedComplexity": 18,
+      "boardComplexity": {
+        "4": 13,
+        "5": 19,
+        "6": 23
+      },
+      "sha256": "5f9ff897030e38ba062dbf983a92c3ecb802e32d445e519e15543b5a5651d368",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "apples",
+      "file": "Levels/01-Easy/Apples.png",
+      "difficulty": 1,
+      "complexity": 19,
+      "estimatedComplexity": 19,
+      "boardComplexity": {
+        "4": 15,
+        "5": 18,
+        "6": 23
+      },
+      "sha256": "8d496dcaa43e6039978b26767f869d4d8d635e26f8b3c8ef0fd59f13f52c6eae",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "plates",
+      "file": "Levels/01-Easy/plates.jpeg",
+      "difficulty": 1,
+      "complexity": 23,
+      "estimatedComplexity": 23,
+      "boardComplexity": {
+        "4": 19,
+        "5": 23,
+        "6": 29
+      },
+      "sha256": "3a34673d29b988c0eb52d24c49baf5e10a03e1dcf7f0a890b66b6da3229d20cc",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "easter-eggs",
+      "file": "Levels/01-Easy/Easter eggs.PNG",
+      "difficulty": 1,
+      "complexity": 24,
+      "estimatedComplexity": 24,
+      "boardComplexity": {
+        "4": 20,
+        "5": 25,
+        "6": 29
+      },
+      "sha256": "95a8ff739c82c82c228b1825560f24b51d9944d6a4c60da4c963f6ce3f44b714",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "easter",
+      "file": "Levels/01-Easy/Easter.PNG",
+      "difficulty": 1,
+      "complexity": 25,
+      "estimatedComplexity": 25,
+      "boardComplexity": {
+        "4": 22,
+        "5": 26,
+        "6": 31
+      },
+      "sha256": "0639da4bd81476ec47c3e9f80c956941178af4075edb1d93c7dc749cf5ef14ef",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "orca",
+      "file": "Levels/02-Moderate/Orca.png",
+      "difficulty": 2,
+      "complexity": 31,
+      "estimatedComplexity": 31,
+      "boardComplexity": {
+        "4": 23,
+        "5": 31,
+        "6": 41
+      },
+      "sha256": "ec0e8890cbba9cc065da0e183a5cb53c528abada7f07b1e214785d1dbe9d9a32",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "zebras",
+      "file": "Levels/02-Moderate/Zebras.JPG",
+      "difficulty": 2,
+      "complexity": 33,
+      "estimatedComplexity": 33,
+      "boardComplexity": {
+        "4": 36,
+        "5": 31,
+        "6": 32
+      },
+      "sha256": "a593cc8f6a401889ed64f55b8bdafac457c006976516f16aad6243b7fc4f9311",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "pizza",
+      "file": "Levels/02-Moderate/Pizza.jpg",
+      "difficulty": 2,
+      "complexity": 37,
+      "estimatedComplexity": 37,
+      "boardComplexity": {
+        "4": 21,
+        "5": 36,
+        "6": 57
+      },
+      "sha256": "20e2392943fc722823dfa3fb281999bc215f9855f87004951fa34fc34703c33c",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "spacewalk",
+      "file": "Levels/02-Moderate/SpaceWalk.png",
+      "difficulty": 2,
+      "complexity": 38,
+      "estimatedComplexity": 38,
+      "boardComplexity": {
+        "4": 26,
+        "5": 35,
+        "6": 51
+      },
+      "sha256": "5dcbb98b777766567bfd544ff49fcc4178c699eaa446d593211268b3a0643940",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "puppies",
+      "file": "Levels/02-Moderate/Puppies.PNG",
+      "difficulty": 2,
+      "complexity": 40,
+      "estimatedComplexity": 40,
+      "boardComplexity": {
+        "4": 28,
+        "5": 44,
+        "6": 47
+      },
+      "sha256": "6602a02ef928ea7dcf1aba5e2bc3f89e0b6d66d0078cf4fcb859f729f10f477e",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "cards",
+      "file": "Levels/02-Moderate/Cards.png",
+      "difficulty": 2,
+      "complexity": 44,
+      "estimatedComplexity": 44,
+      "boardComplexity": {
+        "4": 52,
+        "5": 44,
+        "6": 37
+      },
+      "sha256": "20c62000ffa46e35596070086c8e41a5cf36434e66c8c22decb8b57854b1fd59",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "kittens",
+      "file": "Levels/02-Moderate/Kittens.png",
+      "difficulty": 2,
+      "complexity": 45,
+      "estimatedComplexity": 45,
+      "boardComplexity": {
+        "4": 31,
+        "5": 48,
+        "6": 55
+      },
+      "sha256": "6a6a131b7eaa59699dde650a8578dea26e1270b0bd05fd60480e1ae1ce26572b",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "car",
+      "file": "Levels/02-Moderate/Car.jpeg",
+      "difficulty": 2,
+      "complexity": 49,
+      "estimatedComplexity": 49,
+      "boardComplexity": {
+        "4": 43,
+        "5": 48,
+        "6": 54
+      },
+      "sha256": "61a033cee287392b37dafb9bcff2671f0dfd957d51f22db50e83a27e91325e05",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "flowers",
+      "file": "Levels/03-Hard/Flowers.PNG",
+      "difficulty": 3,
+      "complexity": 57,
+      "estimatedComplexity": 57,
+      "boardComplexity": {
+        "4": 46,
+        "5": 59,
+        "6": 65
+      },
+      "sha256": "243427a55258717ef2ad9f5eb9ab753780c5789f0ef7a6520c896ca21fb88668",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "lion",
+      "file": "Levels/03-Hard/Lion.png",
+      "difficulty": 3,
+      "complexity": 61,
+      "estimatedComplexity": 61,
+      "boardComplexity": {
+        "4": 54,
+        "5": 59,
+        "6": 70
+      },
+      "sha256": "fbc261c5cca5ec461dc252ffcb59c66a698dcfa1810781165376fca18764dc33",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "calf",
+      "file": "Levels/03-Hard/Calf.png",
+      "difficulty": 3,
+      "complexity": 62,
+      "estimatedComplexity": 62,
+      "boardComplexity": {
+        "4": 60,
+        "5": 58,
+        "6": 69
+      },
+      "sha256": "5ade33e00e1a40503e2e5de244fc0be110ad594890fad6e281bab800052e38db",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "4thofjuly",
+      "file": "Levels/03-Hard/4thOfJuly.png",
+      "difficulty": 3,
+      "complexity": 66,
+      "estimatedComplexity": 66,
+      "boardComplexity": {
+        "4": 61,
+        "5": 66,
+        "6": 71
+      },
+      "sha256": "3ba812dc25bb80f625fc15df31cc12125e4604bbdba7c652eb145cfc15a1fdd0",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "morrobay",
+      "file": "Levels/03-Hard/MorroBay.png",
+      "difficulty": 3,
+      "complexity": 66,
+      "estimatedComplexity": 66,
+      "boardComplexity": {
+        "4": 58,
+        "5": 61,
+        "6": 76
+      },
+      "sha256": "37ebdece43fec3dcbe25e4faec95dd90233c05cd4591db5866d19335a20ec121",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "tropicalfish",
+      "file": "Levels/03-Hard/TropicalFish.jpg",
+      "difficulty": 3,
+      "complexity": 66,
+      "estimatedComplexity": 66,
+      "boardComplexity": {
+        "4": 59,
+        "5": 68,
+        "6": 73
+      },
+      "sha256": "6d9146622b37de4923e33667daf51f6acc9fdfb51590ee6d78093ff9220e39be",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "countryside",
+      "file": "Levels/03-Hard/Countryside.PNG",
+      "difficulty": 3,
+      "complexity": 68,
+      "estimatedComplexity": 68,
+      "boardComplexity": {
+        "4": 58,
+        "5": 69,
+        "6": 76
+      },
+      "sha256": "71465a1c2a8667f340107902ffb5374b6621c1ef529c8a36639228c48080f9f8",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "leafs",
+      "file": "Levels/03-Hard/Leafs.JPG",
+      "difficulty": 3,
+      "complexity": 71,
+      "estimatedComplexity": 71,
+      "boardComplexity": {
+        "4": 66,
+        "5": 68,
+        "6": 76
+      },
+      "sha256": "9700b5c0295abb9344475cc21995b54e8f3baf070b6eeb23280e10f640dfbcaf",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "hummingbird",
+      "file": "Levels/03-Hard/Hummingbird .jpg",
+      "difficulty": 3,
+      "complexity": 75,
+      "estimatedComplexity": 75,
+      "boardComplexity": {
+        "4": 56,
+        "5": 76,
+        "6": 80
+      },
+      "sha256": "c4345ee33fa951d25f49f473f8489baa6a71d14af8c3af09eba4557433e189a3",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "lonepine",
+      "file": "Levels/04-Expert/LonePine.png",
+      "difficulty": 4,
+      "complexity": 77,
+      "estimatedComplexity": 77,
+      "boardComplexity": {
+        "4": 70,
+        "5": 76,
+        "6": 81
+      },
+      "sha256": "93a048bb9621df97f6e1c9775722471d0f972817324650af9d983ec65acb8e03",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "fireworks",
+      "file": "Levels/04-Expert/Fireworks .jpg",
+      "difficulty": 4,
+      "complexity": 80,
+      "estimatedComplexity": 80,
+      "boardComplexity": {
+        "4": 73,
+        "5": 81,
+        "6": 84
+      },
+      "sha256": "376280d69a8329a7e20165f8ad3f29b3c255730de166d296471fe40af3125a59",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "jellyfish",
+      "file": "Levels/04-Expert/Jellyfish .jpg",
+      "difficulty": 4,
+      "complexity": 82,
+      "estimatedComplexity": 82,
+      "boardComplexity": {
+        "4": 77,
+        "5": 81,
+        "6": 88
+      },
+      "sha256": "b41d5c9c135da5ddd6ab364a72de4b2ccc875dec881e2be82e10a7f919a10443",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "goldengate",
+      "file": "Levels/04-Expert/GoldenGate.JPG",
+      "difficulty": 4,
+      "complexity": 84,
+      "estimatedComplexity": 84,
+      "boardComplexity": {
+        "4": 80,
+        "5": 84,
+        "6": 88
+      },
+      "sha256": "8ba8656fb74b2c8c973295e03ca608e5f95d17965869bc2536f0b073186c019d",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "darksideofthemoon",
+      "file": "Levels/04-Expert/DarkSideOfTheMoon.jpeg",
+      "difficulty": 4,
+      "complexity": 87,
+      "estimatedComplexity": 87,
+      "boardComplexity": {
+        "4": 84,
+        "5": 85,
+        "6": 93
+      },
+      "sha256": "b1ca45e1aab91fec646eb3f80856faf43f8797526be6cd802ecf2eca90e2c43c",
+      "classification": "automatic",
+      "enabled": true
+    },
+    {
+      "id": "pelican",
+      "file": "Levels/04-Expert/Pelican .jpg",
+      "difficulty": 4,
+      "complexity": 98,
+      "estimatedComplexity": 98,
+      "boardComplexity": {
+        "4": 95,
+        "5": 97,
+        "6": 100
+      },
+      "sha256": "a27ccffcb9b890fad46832e7227ca4d3598cfa819c4cd66e48f0cac32ff397d1",
+      "classification": "automatic",
+      "enabled": true
+    }
+  ]
+}
